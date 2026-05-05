@@ -1,0 +1,46 @@
+# =============================================================================
+# DermogramAnalyzer .gitignore
+# =============================================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ---------- Virtual environments ----------
+.venv/
+venv/
+env/
+
+# ---------- Jupyter ----------
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# ---------- Data files (may be large or private) ----------
+data/*
+!data/.gitkeep
+
+# ---------- Generated results / outputs ----------
+results/*
+!results/.gitkeep
+output/
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- Old root-level files (remove after migration) ----------
+# These will be cleaned up once the project is fully migrated
